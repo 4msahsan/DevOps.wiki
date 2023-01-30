@@ -99,13 +99,27 @@ OS name: "linux", version: "4.18.0-348.12.2.el8_5.x86_64", arch: "amd64", family
 /usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/root/bin:/root/bin:/usr/lib/jvm/jre-11-openjdk-11.0.18.0.10-2.el8_7.x86_64:/opt/maven:/opt/maven/bin:/root/bin:/usr/lib/jvm/jre-11-openjdk-11.0.18.0.10-2.el8_7.x86_64:/opt/maven:/opt/maven/maven/bin
 [root@jenkins ~]#
 
-
-
-
-
-
-
-
-
-
 </pre>
+![Alt text](https://github.com/4msahsan/DevOps/blob/main/png-maven/01.png "msahsan@hotmail.com")
+![Alt text](https://github.com/4msahsan/DevOps/blob/main/png-maven/02.png "msahsan@hotmail.com")
+![Alt text](https://github.com/4msahsan/DevOps/blob/main/png-maven/03.png "msahsan@hotmail.com")
+![Alt text](https://github.com/4msahsan/DevOps/blob/main/png-maven/04.png "msahsan@hotmail.com")
+![Alt text](https://github.com/4msahsan/DevOps/blob/main/png-maven/05.png "msahsan@hotmail.com")
+![Alt text](https://github.com/4msahsan/DevOps/blob/main/png-maven/06.png "msahsan@hotmail.com")
+![Alt text](https://github.com/4msahsan/DevOps/blob/main/png-maven/07.png "msahsan@hotmail.com")
+![Alt text](https://github.com/4msahsan/DevOps/blob/main/png-maven/08.png "msahsan@hotmail.com")
+![Alt text](https://github.com/4msahsan/DevOps/blob/main/png-maven/09.png "msahsan@hotmail.com")
+![Alt text](https://github.com/4msahsan/DevOps/blob/main/png-maven/10.png "msahsan@hotmail.com")
+![Alt text](https://github.com/4msahsan/DevOps/blob/main/png-maven/11.png "msahsan@hotmail.com")
+![Alt text](https://github.com/4msahsan/DevOps/blob/main/png-maven/12.png "msahsan@hotmail.com")
+![Alt text](https://github.com/4msahsan/DevOps/blob/main/png-maven/13.png "msahsan@hotmail.com")
+![Alt text](https://github.com/4msahsan/DevOps/blob/main/png-maven/14.png "msahsan@hotmail.com")
+![Alt text](https://github.com/4msahsan/DevOps/blob/main/png-maven/15.png "msahsan@hotmail.com")
+![Alt text](https://github.com/4msahsan/DevOps/blob/main/png-maven/16.png "msahsan@hotmail.com")
+![Alt text](https://github.com/4msahsan/DevOps/blob/main/png-maven/17.png "msahsan@hotmail.com")
+![Alt text](https://github.com/4msahsan/DevOps/blob/main/png-maven/18.png "msahsan@hotmail.com")
+![Alt text](https://github.com/4msahsan/DevOps/blob/main/png-maven/19.png "msahsan@hotmail.com")
+![Alt text](https://github.com/4msahsan/DevOps/blob/main/png-maven/20.png "msahsan@hotmail.com")
+![Alt text](https://github.com/4msahsan/DevOps/blob/main/png-maven/21.png "msahsan@hotmail.com") 
+![Alt text](https://github.com/4msahsan/DevOps/blob/main/png-maven/22.png "msahsan@hotmail.com")
+![Alt text](https://github.com/4msahsan/DevOps/blob/main/png-maven/23.png "msahsan@hotmail.com")
